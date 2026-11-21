@@ -35,20 +35,20 @@
                                 <div class="row">
                                     <div class="col-lg-12 form-group">
                                         <select class="form-select style3" name="service">
-                                            <option hidden disabled="disabled" selected="selected">Select Services</option>
-                                            <option value="">Ovulation Induction</option>
-                                            <option value="">IVF</option>
-                                            <option value="">IUI</option>
-                                            <option value="">ICSI</option>
-                                            <option value="">Surgical Sperm Retrieval</option>
-                                            <option value="">Blastocyst Culture</option>
-                                            <option value="">Laser Assited Hatching  </option>
-                                            <option value="">Sperm Freezing </option>
-                                            <option value="">Oocyte Vitrification </option>
-                                            <option value="">Embryo Cryopreservation  </option>
-                                            <option value="">Reproductive Surgery</option>
-                                            <option value="">Special Services   </option>
-                                            <option value="">Donor Program </option>
+                                            <option value="" hidden disabled="disabled" selected="selected">Select Services</option>
+                                            <option value="Ovulation Induction">Ovulation Induction</option>
+                                            <option value="IVF">IVF</option>
+                                            <option value="IUI">IUI</option>
+                                            <option value="ICSI">ICSI</option>
+                                            <option value="Surgical Sperm Retrieval">Surgical Sperm Retrieval</option>
+                                            <option value="Blastocyst Culture">Blastocyst Culture</option>
+                                            <option value="Laser Assisted Hatching">Laser Assisted Hatching</option>
+                                            <option value="Sperm Freezing">Sperm Freezing</option>
+                                            <option value="Oocyte Vitrification">Oocyte Vitrification</option>
+                                            <option value="Embryo Cryopreservation">Embryo Cryopreservation</option>
+                                            <option value="Reproductive Surgery">Reproductive Surgery</option>
+                                            <option value="Special Services">Special Services</option>
+                                            <option value="Donor Program">Donor Program</option>
                                         </select></div>
                                   
                                     <div class="col-lg-12 form-group"><input type="text" class="form-control style3"
@@ -61,8 +61,10 @@
                                             
                                     <div class="col-lg-12 form-group">
                                         <textarea cols="20" rows="5" name="message" class="form-control" placeholder="Write your message." autocomplete="off" spellcheck="false"></textarea>
-                                    </div>        
-                         
+                                    </div>
+
+                                    <?php include 'consent-block.php'; ?>
+
                                     <div class="col-xl-12 text-center"><button type="submit" class="vs-btn style2"> Submit <i class="far fa-calendar-alt"></i></button></div>
                                 </div>
                             </div>

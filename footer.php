@@ -112,10 +112,12 @@
                         <p class="mb-0 text-white">Copyright <i class="fal fa-copyright"></i> 2023 
                         <a class="text-white" href="index">Kailash fertility & IVF </a>. Design by <a class="text-white" target="_blank" href="https://brandingpioneers.com/">Branding Pioneers</a>.</p>
                     </div>
-                    <div class="col-auto d-none d-md-block">
+                    <div class="col-12 col-md-auto text-center pt-2 pt-md-0">
                         <ul class="footer-bottom-menu">
-                            <li><a href="#">Privacy</a></li>
-                            <li><a href="#">Terms</a></li>
+                            <li><a href="privacy-policy">Privacy Policy</a></li>
+                            <li><a href="privacy-policy-hi" lang="hi">गोपनीयता नीति</a></li>
+                            <li><a href="terms">Terms</a></li>
+                            <li><a href="data-request">Your Data Rights</a></li>
                             <li><a href="contact">Contact</a></li>
                             <li><a href="about">About</a></li>
                         </ul>
@@ -129,10 +131,6 @@
         
    
         
-        <!--For AJAX Code-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
-      
-    
     <script src="assets/js/vendor/jquery-3.6.0.min.js"></script>
     <script src="assets/js/app.min.js"></script>
     <script src="assets/js/vscustom-carousel.min.js"></script>

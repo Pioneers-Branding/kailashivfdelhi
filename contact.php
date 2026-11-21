@@ -46,7 +46,7 @@
                     <form accept-charset='UTF-8' action='https://app.formester.com/forms/upMRtDm40aF8/submissions' method='POST' class="ajax-contact form-wrap3 mb-30" data-bg-color="#f3f6f7">
                         <div class="form-title">
                             <h3 class="mt-n2 fls-n2 mb-0">Send Us a Message</h3>
-                            <p class="text-theme mb-4">Your email address will not be published*</p>
+                            <p class="text-theme mb-4">Share your details and our team will get in touch.</p>
                         </div>
                         <div class="form-group mb-15">
                             <input type="text" class="form-control style3" name="name"  placeholder="Name" onkeypress="return (event.charCode > 64 && event.charCode < 91) || (event.charCode > 96 && event.charCode < 123) || (event.charCode == 32)" required>  <i class="fal fa-user"></i>
@@ -59,7 +59,9 @@
                         </div>
                         <div class="form-group mb-15">
                             <textarea name="message" cols="30" rows="3" class="form-control style3" placeholder="Message"></textarea> <i class="fal fa-pencil-alt"></i></div>
-                            
+
+                        <?php include 'consent-block.php'; ?>
+
                          <div class="form-btn pt-15">
                             <button class="vs-btn style2" name="submit">Send Message<i class="fas fa-chevron-right"></i>
                             </button>

@@ -83,8 +83,9 @@
                  
                   <div class="col-lg-12 form-group"><input type="text" name="name" required class="form-control style3"  placeholder="Your Name"> <i class="fal small fa-user"></i></div>
                   <div class="col-lg-12 form-group"><input type="email" name="email" class="form-control style3" placeholder="Email Address"> <i class="fal small fa-envelope"></i></div>
-                  <div class="col-lg-12 form-group"><input type="number" name="phone" class="form-control style3" placeholder="Your Phone"> <i class="fal small fa-phone" required></i></div>
+                  <div class="col-lg-12 form-group"><input type="number" name="phone" class="form-control style3" placeholder="Your Phone" required> <i class="fal small fa-phone"></i></div>
                   <div class="col-lg-12 form-group"><input type="text" name="date" class="dateTime-pick form-control style3"  placeholder="Select Date & Time"> <i class="fal small fa-calendar-alt"></i></div>
+                  <?php include 'consent-block.php'; ?>
                   <div class="col-xl-12 text-center"><button type="submit" class="vs-btn style2">Make Appointment<i class="far fa-calendar-alt"></i></button></div>
                 </div>
               </div>

@@ -521,7 +521,9 @@ document.getElementById("wid_1763017120012").appendChild(sc);
                                         placeholder="Email Address"> <i class="fal small fa-envelope"></i></div>     
                                 <div class="form-group col-xl-12 mb-15">
                             <textarea name="message" cols="30" rows="3" class="form-control style3" placeholder="Message"></textarea> <i class="fal fa-pencil-alt"></i></div>
-                                        
+
+                                <?php include 'consent-block.php'; ?>
+
                                 <div class="col-xl-12 text-center"><button type="submit" name="submit" class="vs-btn style2">Make
                                         Appointment<i class="far fa-calendar-alt"></i></button></div>
                             </div>

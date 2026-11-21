@@ -39,4 +39,113 @@
             position: absolute;
             border-radius: 25px;
         }
+
+        /* DPDP consent block (consent-block.php). Overrides the theme, which hides all checkboxes and capitalises labels. */
+        .consent-block {
+            font-size: 14px;
+            line-height: 1.5;
+            text-align: left;
+            margin-bottom: 15px;
+        }
+        .consent-block .consent-note {
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+        .consent-block .consent-check {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin: 0 0 8px;
+            padding-left: 0;
+            text-transform: none;
+            cursor: pointer;
+        }
+        .consent-block .consent-check:before {
+            display: none;
+        }
+        .consent-block input[type=checkbox] {
+            display: inline-block;
+            visibility: visible;
+            opacity: 1;
+            width: 18px;
+            height: 18px;
+            flex: 0 0 18px;
+            margin: 2px 0 0;
+            accent-color: var(--theme-color);
+        }
+        .consent-block a {
+            text-decoration: underline;
+        }
+
+        /* Privacy Policy, Terms and Data Rights pages */
+        .policy-content {
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: 17px;
+        }
+        .policy-content h2 {
+            font-size: 26px;
+            margin: 40px 0 15px;
+        }
+        .policy-content h3 {
+            font-size: 20px;
+            margin: 25px 0 10px;
+        }
+        .policy-content ul {
+            padding-left: 22px;
+            margin-bottom: 15px;
+        }
+        .policy-content li {
+            list-style: disc;
+            margin-bottom: 6px;
+        }
+        .policy-content table {
+            width: 100%;
+            margin-bottom: 20px;
+            font-size: 15px;
+        }
+        .policy-content th,
+        .policy-content td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            vertical-align: top;
+        }
+        .policy-content th {
+            background: #f3f6f7;
+        }
+        .policy-content a {
+            text-decoration: underline;
+        }
+        .policy-meta {
+            color: #777;
+            font-size: 15px;
+        }
+        .policy-box {
+            background: #f3f6f7;
+            border-left: 4px solid var(--theme-color);
+            padding: 20px 25px;
+            margin: 20px 0;
+        }
+        .policy-box p {
+            margin-bottom: 6px;
+        }
+        .data-request-form label {
+            text-transform: none;
+            font-weight: 600;
+        }
+        .data-request-form fieldset {
+            border: 0;
+            padding: 0;
+            margin: 0;
+        }
+        .data-request-form .form-control,
+        .data-request-form .form-select {
+            margin-bottom: 18px;
+        }
+        @media (max-width: 767px) {
+            .policy-content table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
     </style>
